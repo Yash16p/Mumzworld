@@ -1,0 +1,33 @@
+.confidence-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.confidence-badge.high {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.confidence-badge.medium {
+  background: #feebc8;
+  color: #7c2d12;
+}
+
+.confidence-badge.low {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.confidence-label {
+  font-size: 0.85rem;
+}
+
+.confidence-score {
+  font-size: 1rem;
+  font-weight: 800;
+}

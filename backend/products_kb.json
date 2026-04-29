@@ -1,0 +1,287 @@
+[
+  {
+    "id": "p001",
+    "category": "baby_stroller",
+    "title_en": "Joie Litetrax 4 Pushchair - Coal",
+    "bullets_en": [
+      "Lightweight aluminium frame at just 7.4kg, easy to lift and carry",
+      "One-hand fold for quick storage on the go",
+      "Adjustable recline suitable from birth with lie-flat position",
+      "Large shopping basket holds up to 5kg of essentials"
+    ],
+    "title_ar": "عربة جوي لايتتراكس 4 - اللون الفحمي",
+    "bullets_ar": [
+      "إطار ألومنيوم خفيف الوزن بـ 7.4 كجم فقط، سهل الحمل والنقل",
+      "طي بيد واحدة للتخزين السريع أثناء التنقل",
+      "ظهر قابل للتعديل مناسب من الولادة مع وضعية الاستلقاء الكامل",
+      "سلة تسوق كبيرة تتسع حتى 5 كجم من الأغراض الأساسية"
+    ],
+    "age_range": "0-36 months"
+  },
+  {
+    "id": "p002",
+    "category": "baby_stroller",
+    "title_en": "Cybex Eezy S Twist+ 2 Stroller - Deep Black",
+    "bullets_en": [
+      "360° rotatable seat lets you switch from world-facing to parent-facing in seconds",
+      "Compact one-hand fold fits in most car boots",
+      "Extendable UPF50+ sun canopy protects from harsh GCC sun",
+      "Compatible with Cybex infant car seats for travel system use"
+    ],
+    "title_ar": "عربة سايبكس إيزي إس تويست+ 2 - أسود عميق",
+    "bullets_ar": [
+      "مقعد دوّار 360° يتيح التبديل بين وضعية مواجهة العالم والوالدين في ثوانٍ",
+      "طي مدمج بيد واحدة يناسب معظم صناديق السيارات",
+      "غطاء شمسي قابل للتمديد بحماية UPF50+ من شمس دول الخليج",
+      "متوافق مع مقاعد سيارة سايبكس للرضع لاستخدام نظام السفر"
+    ],
+    "age_range": "0-22 kg"
+  },
+  {
+    "id": "p003",
+    "category": "baby_bottle",
+    "title_en": "Philips Avent Natural Baby Bottle 260ml - Twin Pack",
+    "bullets_en": [
+      "Wide breast-shaped nipple promotes natural latch-on",
+      "Anti-colic valve reduces air intake for comfortable feeding",
+      "BPA-free materials ensure safe feeding for your little one",
+      "Easy to clean and assemble with just 3 pieces"
+    ],
+    "title_ar": "زجاجة رضاعة فيليبس أفنت الطبيعية 260 مل - عبوة مزدوجة",
+    "bullets_ar": [
+      "حلمة عريضة بشكل الثدي تعزز الإمساك الطبيعي",
+      "صمام مضاد للمغص يقلل من دخول الهواء للرضاعة المريحة",
+      "مواد خالية من BPA تضمن رضاعة آمنة لطفلك",
+      "سهلة التنظيف والتركيب بـ 3 قطع فقط"
+    ],
+    "age_range": "0+ months"
+  },
+  {
+    "id": "p004",
+    "category": "baby_bottle",
+    "title_en": "Tommee Tippee Closer to Nature Bottle 340ml",
+    "bullets_en": [
+      "Award-winning breast-like nipple for easy switching between breast and bottle",
+      "Sensitive Easi-Vent valve prevents colic by reducing air bubbles",
+      "Heat sensing technology changes color when milk is too hot",
+      "Dishwasher and microwave safe for busy parents"
+    ],
+    "title_ar": "زجاجة تومي تيبي الأقرب للطبيعة 340 مل",
+    "bullets_ar": [
+      "حلمة حائزة على جوائز تشبه الثدي للتبديل السهل بين الرضاعة الطبيعية والزجاجة",
+      "صمام إيزي-فنت الحساس يمنع المغص بتقليل فقاعات الهواء",
+      "تقنية استشعار الحرارة تغير اللون عندما يكون الحليب ساخناً جداً",
+      "آمنة لغسالة الصحون والميكروويف للآباء المشغولين"
+    ],
+    "age_range": "0+ months"
+  },
+  {
+    "id": "p005",
+    "category": "car_seat",
+    "title_en": "Maxi-Cosi Pebble 360 Infant Car Seat - Essential Black",
+    "bullets_en": [
+      "360° rotation for easy in-and-out access without back strain",
+      "i-Size safety standard provides enhanced protection for your newborn",
+      "Removable infant insert ensures perfect fit from birth",
+      "Compatible with Maxi-Cosi strollers for seamless travel system"
+    ],
+    "title_ar": "مقعد سيارة ماكسي-كوزي بيبل 360 للرضع - أسود أساسي",
+    "bullets_ar": [
+      "دوران 360° للوصول السهل دون إجهاد الظهر",
+      "معيار الأمان i-Size يوفر حماية معززة لمولودك الجديد",
+      "حشوة قابلة للإزالة تضمن ملاءمة مثالية من الولادة",
+      "متوافق مع عربات ماكسي-كوزي لنظام سفر سلس"
+    ],
+    "age_range": "0-15 months"
+  },
+  {
+    "id": "p006",
+    "category": "baby_toy",
+    "title_en": "Fisher-Price Laugh & Learn Smart Stages Puppy",
+    "bullets_en": [
+      "3 Smart Stages levels grow with your baby from 6 months to 3 years",
+      "Teaches 100+ first words, body parts, colors and shapes",
+      "Soft, huggable design perfect for cuddles and playtime",
+      "Hands-on activities include light-up heart and interactive buttons"
+    ],
+    "title_ar": "جرو فيشر-برايس الذكي للضحك والتعلم",
+    "bullets_ar": [
+      "3 مستويات ذكية تنمو مع طفلك من 6 أشهر إلى 3 سنوات",
+      "يعلم أكثر من 100 كلمة أولى وأجزاء الجسم والألوان والأشكال",
+      "تصميم ناعم قابل للعناق مثالي للحضن ووقت اللعب",
+      "أنشطة عملية تشمل قلب مضيء وأزرار تفاعلية"
+    ],
+    "age_range": "6-36 months"
+  },
+  {
+    "id": "p007",
+    "category": "baby_toy",
+    "title_en": "VTech Baby Rattle and Sing Puppy",
+    "bullets_en": [
+      "Colorful rattle beads encourage reaching and grasping",
+      "Press the light-up button to hear songs and phrases",
+      "Soft, textured ears provide sensory stimulation",
+      "Perfect size for little hands to hold and shake"
+    ],
+    "title_ar": "جرو في-تك للخشخشة والغناء",
+    "bullets_ar": [
+      "خرز خشخشة ملون يشجع على المد والإمساك",
+      "اضغط على الزر المضيء لسماع الأغاني والعبارات",
+      "أذنان ناعمتان بملمس محفز للحواس",
+      "حجم مثالي للأيدي الصغيرة للإمساك والهز"
+    ],
+    "age_range": "3-18 months"
+  },
+  {
+    "id": "p008",
+    "category": "baby_clothing",
+    "title_en": "Carter's 5-Pack Short-Sleeve Bodysuits - Neutral Colors",
+    "bullets_en": [
+      "100% soft cotton keeps baby comfortable all day",
+      "Expandable shoulders for easy over-the-head dressing",
+      "Nickel-free snaps on reinforced panel won't irritate skin",
+      "Machine washable for easy care and repeated use"
+    ],
+    "title_ar": "طقم كارترز 5 قطع بودي سوت بأكمام قصيرة - ألوان محايدة",
+    "bullets_ar": [
+      "قطن ناعم 100% يبقي الطفل مرتاحاً طوال اليوم",
+      "أكتاف قابلة للتمدد لسهولة الارتداء فوق الرأس",
+      "أزرار خالية من النيكل على لوحة معززة لا تهيج البشرة",
+      "قابلة للغسل في الغسالة للعناية السهلة والاستخدام المتكرر"
+    ],
+    "age_range": "0-24 months"
+  },
+  {
+    "id": "p009",
+    "category": "nursing",
+    "title_en": "Medela Freestyle Flex Double Electric Breast Pump",
+    "bullets_en": [
+      "Closed system protects milk from contamination for safe feeding",
+      "USB rechargeable battery provides up to 3 hours of pumping",
+      "2-Phase Expression mimics baby's natural sucking rhythm",
+      "Compact and lightweight design fits in your handbag"
+    ],
+    "title_ar": "مضخة حليب ميديلا فريستايل فليكس الكهربائية المزدوجة",
+    "bullets_ar": [
+      "نظام مغلق يحمي الحليب من التلوث للرضاعة الآمنة",
+      "بطارية قابلة للشحن عبر USB توفر حتى 3 ساعات من الضخ",
+      "تعبير ثنائي المرحلة يحاكي إيقاع المص الطبيعي للطفل",
+      "تصميم مدمج وخفيف الوزن يناسب حقيبة يدك"
+    ],
+    "age_range": "0+ months"
+  },
+  {
+    "id": "p010",
+    "category": "diaper",
+    "title_en": "Pampers Premium Care Diapers Size 4 - Mega Box 104 Count",
+    "bullets_en": [
+      "Heart Quilts liner provides our softest comfort ever",
+      "Absorb Away Liner pulls wetness and mess away from skin",
+      "Stretchy sides adapt to your baby's every move",
+      "Wetness indicator changes color when diaper needs changing"
+    ],
+    "title_ar": "حفاضات بامبرز بريميوم كير مقاس 4 - عبوة ميجا 104 حفاض",
+    "bullets_ar": [
+      "بطانة هارت كويلتس توفر أنعم راحة على الإطلاق",
+      "بطانة أبسورب أواي تسحب الرطوبة والفوضى بعيداً عن البشرة",
+      "جوانب مطاطية تتكيف مع كل حركة لطفلك",
+      "مؤشر الرطوبة يتغير لونه عندما يحتاج الحفاض للتغيير"
+    ],
+    "age_range": "9-14 kg"
+  },
+  {
+    "id": "p011",
+    "category": "high_chair",
+    "title_en": "Chicco Polly Magic Relax Highchair - Graphite",
+    "bullets_en": [
+      "4-in-1 design: highchair, recliner, booster and first chair",
+      "8 height positions adapt to any table height",
+      "Removable tray with dishwasher-safe insert for easy cleaning",
+      "Compact fold for convenient storage when not in use"
+    ],
+    "title_ar": "كرسي طعام شيكو بولي ماجيك ريلاكس - جرافيت",
+    "bullets_ar": [
+      "تصميم 4 في 1: كرسي طعام، كرسي استلقاء، معزز وكرسي أول",
+      "8 مستويات ارتفاع تتكيف مع أي ارتفاع طاولة",
+      "صينية قابلة للإزالة مع حشوة آمنة لغسالة الصحون للتنظيف السهل",
+      "طي مدمج للتخزين المريح عند عدم الاستخدام"
+    ],
+    "age_range": "0-36 months"
+  },
+  {
+    "id": "p012",
+    "category": "baby_monitor",
+    "title_en": "Motorola MBP36S Digital Video Baby Monitor with 3.5\" Screen",
+    "bullets_en": [
+      "Crystal clear 3.5\" color screen with infrared night vision",
+      "Two-way communication lets you soothe baby from another room",
+      "Room temperature display helps maintain comfortable nursery",
+      "Up to 300m range gives you freedom to move around home"
+    ],
+    "title_ar": "جهاز مراقبة الطفل الرقمي موتورولا MBP36S بشاشة 3.5 بوصة",
+    "bullets_ar": [
+      "شاشة ملونة واضحة 3.5 بوصة مع رؤية ليلية بالأشعة تحت الحمراء",
+      "اتصال ثنائي الاتجاه يتيح لك تهدئة الطفل من غرفة أخرى",
+      "عرض درجة حرارة الغرفة يساعد في الحفاظ على حضانة مريحة",
+      "مدى يصل إلى 300 متر يمنحك حرية التنقل في المنزل"
+    ],
+    "age_range": "0+ months"
+  },
+  {
+    "id": "p013",
+    "category": "baby_carrier",
+    "title_en": "Ergobaby Omni 360 All-Position Baby Carrier - Cool Air Mesh",
+    "bullets_en": [
+      "4 ergonomic carry positions: front-inward, front-outward, hip and back",
+      "Cool Air Mesh fabric provides maximum breathability in GCC heat",
+      "Lumbar support waistbelt distributes weight evenly for comfort",
+      "Adjustable from newborn to toddler without infant insert"
+    ],
+    "title_ar": "حمالة أطفال إرجوبيبي أومني 360 لجميع الأوضاع - شبكة هواء بارد",
+    "bullets_ar": [
+      "4 أوضاع حمل مريحة: أمامي للداخل، أمامي للخارج، جانبي وخلفي",
+      "قماش شبكة هواء بارد يوفر أقصى تهوية في حرارة الخليج",
+      "حزام خصر بدعم قطني يوزع الوزن بالتساوي للراحة",
+      "قابل للتعديل من المولود الجديد إلى الطفل الدارج بدون حشوة رضيع"
+    ],
+    "age_range": "0-48 months"
+  },
+  {
+    "id": "p014",
+    "category": "baby_bath",
+    "title_en": "Angelcare Soft Touch Bath Support - Aqua",
+    "bullets_en": [
+      "Soft, cushioned surface provides comfortable bathing position",
+      "Ergonomic design supports baby's head, neck and back",
+      "Quick-dry foam prevents mold and mildew buildup",
+      "Fits most standard bathtubs and sinks for versatile use"
+    ],
+    "title_ar": "دعامة استحمام أنجل كير سوفت تاتش - أكوا",
+    "bullets_ar": [
+      "سطح ناعم ومبطن يوفر وضعية استحمام مريحة",
+      "تصميم مريح يدعم رأس الطفل ورقبته وظهره",
+      "رغوة سريعة الجفاف تمنع تراكم العفن والفطريات",
+      "تناسب معظم أحواض الاستحمام والأحواض القياسية للاستخدام المتعدد"
+    ],
+    "age_range": "0-6 months"
+  },
+  {
+    "id": "p015",
+    "category": "pacifier",
+    "title_en": "MAM Perfect Night Pacifier 6+ Months - Twin Pack",
+    "bullets_en": [
+      "Glow-in-the-dark button makes it easy to find at night",
+      "Curved shield fits baby's face perfectly without marks",
+      "Orthodontic nipple supports healthy oral development",
+      "Sterilizing case included for on-the-go hygiene"
+    ],
+    "title_ar": "لهاية مام بيرفكت نايت 6+ أشهر - عبوة مزدوجة",
+    "bullets_ar": [
+      "زر مضيء في الظلام يسهل العثور عليها ليلاً",
+      "درع منحني يناسب وجه الطفل تماماً بدون علامات",
+      "حلمة تقويمية تدعم التطور الفموي الصحي",
+      "علبة تعقيم مرفقة للنظافة أثناء التنقل"
+    ],
+    "age_range": "6+ months"
+  }
+]

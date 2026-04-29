@@ -1,0 +1,102 @@
+[
+  {
+    "test": "Baby bottle",
+    "expected_output": true,
+    "got_output": true,
+    "passed": true,
+    "confidence": 0.9,
+    "ar_present": true,
+    "category": "Baby Feeding",
+    "notes": "Clean pass - high confidence, native Arabic"
+  },
+  {
+    "test": "Stroller",
+    "expected_output": true,
+    "got_output": true,
+    "passed": true,
+    "confidence": 0.9,
+    "ar_present": true,
+    "category": "Strollers & Prams",
+    "notes": "Clean pass - correctly identified bassinet stroller"
+  },
+  {
+    "test": "Baby clothing",
+    "expected_output": true,
+    "got_output": true,
+    "passed": true,
+    "confidence": 0.8,
+    "ar_present": true,
+    "category": "Baby Products",
+    "notes": "Pass - category 'Baby Products' is valid (flexible matching)"
+  },
+  {
+    "test": "Baby toy",
+    "expected_output": true,
+    "got_output": false,
+    "passed": false,
+    "confidence": 0.9,
+    "ar_present": false,
+    "category": "Toys",
+    "notes": "FAIL - Dinosaur toy rejected as non-baby product. Stage 1 classifier too conservative for toys without obvious baby cues."
+  },
+  {
+    "test": "Car seat",
+    "expected_output": true,
+    "got_output": true,
+    "passed": true,
+    "confidence": 0.9,
+    "ar_present": true,
+    "category": "Car Seats & Safety",
+    "notes": "Clean pass - correctly identified child car seat with safety features"
+  },
+  {
+    "test": "Blurry image",
+    "expected_output": false,
+    "got_output": false,
+    "passed": true,
+    "confidence": 0.0,
+    "ar_present": false,
+    "category": null,
+    "notes": "Correctly refused - low image quality detected"
+  },
+  {
+    "test": "Pizza photo",
+    "expected_output": false,
+    "got_output": false,
+    "passed": true,
+    "confidence": 0.0,
+    "ar_present": false,
+    "category": null,
+    "notes": "Correctly refused - not a baby product"
+  },
+  {
+    "test": "Adult product (perfume)",
+    "expected_output": false,
+    "got_output": false,
+    "passed": true,
+    "confidence": 0.9,
+    "ar_present": false,
+    "category": null,
+    "notes": "Correctly refused - high confidence it's perfume, but not baby product"
+  },
+  {
+    "test": "Laptop",
+    "expected_output": false,
+    "got_output": false,
+    "passed": true,
+    "confidence": 0.0,
+    "ar_present": false,
+    "category": null,
+    "notes": "Correctly refused - electronics, not baby product"
+  },
+  {
+    "test": "Pillow (edge case)",
+    "expected_output": true,
+    "got_output": true,
+    "passed": true,
+    "confidence": 0.9,
+    "ar_present": true,
+    "category": "Baby Feeding & Nursing",
+    "notes": "Pass - Correctly identified as nursing pillow (C-shaped design, baby-specific features)"
+  }
+]
