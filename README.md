@@ -145,23 +145,19 @@ Image → [Stage 1: Vision] → Raw Attributes → [RAG: Retrieve Similar] → [
 
 ### AI Assistants
 
-**Kiro (VS Code)** - Primary (60% of code)
+**Claude** - Primary (30% of code)
 - Used for: FastAPI/React scaffolding, boilerplate, bug fixes, CSS
 - What worked: Fast iteration on UI, API structure
 - What didn't: Generic prompts, suggested overly complex solutions
 - Where I stepped in: RAG logic, confidence tuning, eval rubric
 
-**ChatGPT (GPT-4)** - Secondary (research)
-- Used for: Prompt engineering, Arabic validation, eval test ideas
-- What worked: Helped craft prompts that avoid hallucination
-- What didn't: Initial Arabic prompts produced transliteration
 
 ### Development Workflow (5 hours total)
 
-**Phase 1: MVP (2h)** - Kiro generated structure, I wrote prompts  
-**Phase 2: RAG (1.5h)** - I researched approaches, Kiro generated boilerplate, I implemented scoring  
-**Phase 3: Evals (1h)** - Kiro generated structure, I added adversarial cases  
-**Phase 4: UI Polish (0.5h)** - Kiro generated components, I fixed styling
+**Phase 1: MVP (2h)** - Claude generated structure, I wrote prompts  
+**Phase 2: RAG (1.5h)** - I researched approaches, Claude generated boilerplate, I implemented scoring  
+**Phase 3: Evals (1h)** - Claude generated structure, I added adversarial cases  
+**Phase 4: UI Polish (0.5h)** - Claude generated components, I fixed styling
 
 ### Key Prompts (committed in `backend/pipeline.py`)
 
@@ -170,8 +166,8 @@ Image → [Stage 1: Vision] → Raw Attributes → [RAG: Retrieve Similar] → [
 **Stage 2**: "Generate bilingual PDP matching Mumzworld's style. Use these reference examples: {rag_examples}. Generate EN and AR INDEPENDENTLY (never translate)."
 
 ### Provenance
-- ~60% AI-generated: Boilerplate, UI, API structure
-- ~40% human-written: RAG logic, eval rubric, prompt engineering, threshold tuning
+- ~30% AI-generated: Boilerplate, UI, API structure
+- ~70% human-written: RAG logic, eval rubric, prompt engineering, threshold tuning
 - All AI code reviewed line-by-line and tested
 
 ---
